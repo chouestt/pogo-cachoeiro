@@ -1,1 +1,1 @@
-ranking-pogo-cachoeiro
+pogo-cachoeiro
